@@ -1,18 +1,63 @@
-# 💫 Hi 👋, I'm Amritanshu Rai
-### 🚀 Software Developer | Full-Stack Developer | React.js | Next.js | Node.js | Python
 
-I'm a passionate Software Developer with hands-on experience building responsive web applications, scalable backend services, REST APIs, and AI-powered solutions. I enjoy solving problems, learning new technologies, and creating clean, efficient, and user-friendly applications.
+<!-- MATRIX PROFILE BANNER -->
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Amritanshu Rai - Software Developer" />
+</p>
 
-📧 **Email:** [amritanshurai51@gmail.com](mailto:amritanshurai51@gmail.com)
+<h1 align="center">👋 Hi, I'm Amritanshu Rai</h1>
 
-- 🔭 **Currently working on:** Full-stack web applications using React.js, Next.js, Node.js, Python, and FastAPI, with a focus on API integration, authentication, onboarding workflows, and backend development.
-- 🌱 **Currently learning:** Advanced Python, system design, backend architecture, AI integration, application performance optimization, and cloud technologies.
-- 👯 **Looking to collaborate on:** Open-source projects, React and Next.js applications, MERN stack projects, Python backend services, and AI-powered applications.
-- 💬 **Ask me about:** React.js, JavaScript, TypeScript, Next.js, Node.js, Express.js, Python, FastAPI, REST APIs, MongoDB, PostgreSQL, and Docker.
-- 🤖 **AI Interests:** Building AI-powered applications and integrating LLM APIs such as Claude into real-world projects.
-- 🛠️ **Tools I use:** Git, GitHub, Bitbucket, Postman, Docker, Figma, VS Code, and Vite.
-- 📫 **Reach me at:** [amritanshurai51@gmail.com](mailto:amritanshurai51@gmail.com)
-- ⚡ **Fun fact:** I enjoy turning complex problems into simple, clean, and user-friendly solutions. 🚀
+<h3 align="center">
+  💻 Software Developer | Full-Stack Developer | AI Enthusiast
+</h3>
+
+<p align="center">
+  Building responsive applications, scalable backend services,
+  REST APIs and AI-powered solutions.
+</p>
+
+<p align="center">
+  📧 <a href="mailto:amritanshurai51@gmail.com">Email Me</a> |
+  🌐 <a href="https://portfolio-source-zeta.vercel.app">Portfolio</a>
+</p>
+
+---
+
+## 💻 About Me
+
+I'm a passionate Software Developer with hands-on experience building responsive web applications, scalable backend services, REST APIs, and AI-powered solutions.
+
+- 🔭 **Currently working on:** Full-stack applications using React.js, Next.js, Node.js, Python and FastAPI.
+- 🌱 **Currently learning:** Advanced Python, system design, backend architecture, AI integration and cloud technologies.
+- 👯 **Looking to collaborate on:** Open-source projects, React and Next.js applications, MERN stack projects and AI-powered applications.
+- 💬 **Ask me about:** React.js, JavaScript, TypeScript, Next.js, Node.js, Express.js, Python, FastAPI, REST APIs, MongoDB, PostgreSQL and Docker.
+- 🤖 **AI Interests:** Building AI-powered applications and integrating LLM APIs such as Claude.
+- 🛠️ **Tools I use:** Git, GitHub, Bitbucket, Postman, Docker, Figma, VS Code and Vite.
+- ⚡ **Fun fact:** I enjoy turning complex problems into simple, clean and user-friendly solutions. 🚀
+
+---
+
+## ⚡ Tech Stack
+
+<!-- We'll add technology icons in the next step -->
+
+---
+
+## 🚀 Featured Projects
+
+<!-- We'll add your project cards in the next step -->
+
+---
+
+## 📊 GitHub Statistics
+
+<!-- We'll add GitHub statistics in the next step -->
+
+---
+
+<p align="center">
+  <b>Code • Learn • Build • Repeat 🚀</b>
+</p>
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amritanshu-rai-6b6421243/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amritanshurai51)
