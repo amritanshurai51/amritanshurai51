@@ -36,22 +36,6 @@ I'm a passionate Software Developer with hands-on experience building responsive
 
 ---
 
-## ⚡ Tech Stack
-
-<!-- We'll add technology icons in the next step -->
-
----
-
-## 🚀 Featured Projects
-
-<!-- We'll add your project cards in the next step -->
-
----
-
-## 📊 GitHub Statistics
-
-<!-- We'll add GitHub statistics in the next step -->
-
 ---
 
 <p align="center">
